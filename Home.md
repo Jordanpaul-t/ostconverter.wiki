@@ -1,0 +1,2 @@
+Welcome to the ostconverter wiki!
+To convert your OST files in a suitable and accurate manner you should use [OST Converter](https://www.gaintools.com/ost/). This converter is smart enough to convert all your OST files in one go. Moreover, the application also provides several features to its users for converting the OST files. The OST files can be converted into VCF, PST, EML, EMLX, MSG, and some email formats. Therefore, downloading the application be worthy than converting the files manually.
